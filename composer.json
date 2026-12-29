@@ -32,7 +32,7 @@
         }
     ],
     "require": {
-        "php": "^8.4",
+        "php": ">=8.4",
         "alto/code-highlight": "^1.0",
         "twig/twig": "^3.28"
     },
